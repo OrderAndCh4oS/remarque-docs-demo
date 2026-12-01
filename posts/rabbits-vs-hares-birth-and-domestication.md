@@ -1,5 +1,5 @@
 ---
-{ title: "Rabbits vs. Hares: Birth, Development, and Domestication", description: "Altricial rabbit kits vs. precocial hare leverets, gestation lengths, and why hares were never domesticated", publishedAt: "2026-12-01", category: "wildlife", author: "OrderAndCh4oS", tags: [ rabbits, hares, biology, domestication ], featured: true }
+{ title: "Rabbits vs. Hares: Birth, Development, and Domestication", description: "Altricial rabbit kits vs. precocial hare leverets, gestation lengths, and why hares were never domesticated", publishedAt: "2026-12-01", category: "wildlife", author: "OrderAndCh4oS", url: "https://github.com/OrderAndCh4oS/remarque-docs-demo/blob/main/posts/rabbits-vs-hares-birth-and-domestication.md", tags: [ rabbits, hares, biology, domestication ], featured: true }
 ---
 
 # Rabbits vs. Hares: Birth, Development, and Domestication
