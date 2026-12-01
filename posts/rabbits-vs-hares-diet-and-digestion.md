@@ -8,9 +8,9 @@ Both rabbits and hares are obligate herbivores with specialized teeth and a two-
 
 ## Continuously Growing Hypsodont Teeth
 
-- Lagomorphs possess **open-rooted (hypsodont / elodont) teeth**—including both incisors and cheek teeth—that grow continuously throughout their entire lives at roughly **2–3 mm per week** (about **10–12 cm per year**).
+- Lagomorphs possess **28 total teeth** in adulthood (dental formula **I 2/1, C 0/0, P 3/2, M 3/3** — 6 incisors, 0 canines, and 22 cheek teeth) that are **open-rooted (hypsodont / elodont)** and grow continuously throughout their entire lives at roughly **2–3 mm per week** (about **10–12 cm per year**).
 - Unlike rodents, rabbits and hares have **two pairs of upper incisors**: a large front pair plus a tiny hidden second pair called **peg teeth** directly behind them, which protect the upper palate during gnawing.
-- Constant chewing on abrasive silica-rich grasses, hay, twigs, and bark wears teeth down evenly; without roughage (roughly **80% grass or hay** in a domestic rabbit's diet), teeth overgrow into painful dental spurs.
+- Constant chewing on abrasive silica-rich grasses, hay, twigs, and bark wears teeth down evenly; without roughage (roughly **80% grass or hay** plus **50–150 mL/kg/day** of fresh water in a domestic rabbit's diet), teeth overgrow into painful dental spurs.
 
 ## Cecotrophy (Double Digestion)
 
