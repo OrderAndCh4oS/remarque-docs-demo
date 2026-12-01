@@ -8,7 +8,7 @@ If you see a lagomorph bolt straight into an underground tunnel, you are almost 
 
 ## Underground Warrens vs. Surface Forms
 
-- **European Rabbits (*Oryctolagus cuniculus*)** are skilled excavators that dig interconnected networks of tunnels called **warrens**. Warrens provide thermal insulation, predator refuge, and safe nesting chambers for helpless newborns.
+- **European Rabbits (*Oryctolagus cuniculus*)** are skilled excavators that dig interconnected networks of tunnels called **warrens**, which can reach **3 meters deep and 45 meters long** with multiple bolt-hole exits. Warrens provide thermal insulation, predator refuge, and safe nesting chambers for helpless newborns.
 - **Hares (*Lepus*)** almost never dig burrows. Instead, they press out shallow depressions in grass, heather, or soil called **forms**. Relying on camouflage first and raw speed second, a hare freezes flat in its form until a predator is meters away before launching into a high-speed zigzag sprint.
 - **The Cottontail Exception:** North American **cottontail rabbits** (*Sylvilagus*) do not dig extensive warrens like European rabbits; they often shelter in dense brush or abandoned burrows dug by other mammals, yet they still line shallow surface nests with fur for their altricial young.
 
