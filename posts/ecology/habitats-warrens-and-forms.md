@@ -1,5 +1,5 @@
 ---
-{ title: "Rabbits vs. Hares: Habitats, Burrows, and Social Behavior", description: "Why European rabbits build underground warrens while hares sleep in open-ground forms and live solitary lives", publishedAt: "2026-12-01", category: "wildlife", author: "OrderAndCh4oS", tags: [ rabbits, hares, habitat, behavior ], featured: false }
+{ title: "Rabbits vs. Hares: Habitats, Burrows, and Social Behavior", description: "Why European rabbits build underground warrens while hares sleep in open-ground forms and live solitary lives", publishedAt: "2026-12-01", category: "wildlife", author: "OrderAndCh4oS", url: "https://github.com/OrderAndCh4oS/remarque-docs-demo/blob/main/posts/ecology/habitats-warrens-and-forms.md", tags: [ rabbits, hares, habitat, behavior ], featured: false }
 ---
 
 # Rabbits vs. Hares: Habitats, Burrows, and Social Behavior
