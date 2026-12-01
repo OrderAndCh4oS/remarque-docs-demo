@@ -10,7 +10,8 @@ Perhaps the single sharpest biological divide between rabbits and hares happens 
 
 - **Rabbit newborns (kits or kittens)** are **altricial**: after a short gestation of **28–33 days**, they are born completely blind, deaf, hairless, and unable to regulate their own body temperature. They depend entirely on a warm, fur-lined underground nest (or concealed brush nest in cottontails) and take ~10 days just to open their eyes.
 - **Hare newborns (leverets)** are **precocial**: after a longer gestation of **41–44 days**, leverets are born fully furred, eyes wide open, and capable of hopping within minutes. Because they are born directly on the open ground in a shallow form, immediate camouflage and mobility are critical for survival.
-- To avoid drawing predators to her leverets, a mother hare visits them only briefly—typically **once per evening at dusk** for a few minutes of rich, high-fat milk—and often spreads siblings slightly apart as a defensive hedge.
+- To avoid drawing predators to her leverets, a mother hare visits them only briefly—typically **once per evening at dusk** for a few minutes of exceptionally rich milk containing roughly **20–24% fat and 10–12% protein** (more than five times the fat content of cow's milk)—and often spreads siblings slightly apart as a defensive hedge.
+- **Superfetation in Hares:** Female European brown hares (*Lepus europaeus*) can conceive a **second litter while already pregnant** (a rare reproductive phenomenon called **superfetation**). Because the new embryos develop in the oviduct while the earlier litter nears birth, a doe can carry two litters at different developmental stages simultaneously and shorten the interval between litters by roughly 3–4 days.
 
 ## Gestation & Early Independence
 
@@ -31,4 +32,4 @@ Three traits made European rabbits domesticable while blocking hare domesticatio
 2. **Flight physiology:** Hares evolved to sprint kilometers across open ground; confined hares frequently injure themselves panicking against barriers.
 3. **Breeding resilience:** Rabbits breed readily in captivity, whereas wild hares suppress reproduction under captive stress.
 
-Curious why a "Belgian Hare" *is* a pet while a "Jackrabbit" is wild? Read [Rabbits vs. Hares: Famous Myths and Misnamed Species](rabbits-vs-hares-myths-and-misnamed-species.md).
+For how lagomorph teeth and double digestion sustain rapid growth in both species, see [Rabbits vs. Hares: Diet, Teeth, and Cecotrophy](rabbits-vs-hares-diet-and-digestion.md).
